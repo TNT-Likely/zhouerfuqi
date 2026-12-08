@@ -1,4 +1,4 @@
-# RosterWake 0.4.0 App Store 复审验收
+# RosterBell 0.4.0 App Store 复审验收
 
 2026 年 11 月 26 日 20:33（北京时间）补齐真机录像后提交复审。为在首发时展示标题横幅和搜索图，当晚撤回该次提交，关联素材后于 22:54 重新提审。Apple 回读显示版本、最新提交和三份创意素材均为 `WAITING_FOR_REVIEW`，发布方式为手动发布。关联构建为 `0.4.0 (1795614742)`，对应源代码 `224ad93`。
 
@@ -14,4 +14,4 @@
 | 关联创意素材后再次提审 | PASS | 英文和简中的默认标题、搜索图共四个位置均已关联。新提交时间为 `2026-11-26T14:54:55.646Z`，原构建、真机录像和审核备注已核对。回执保存在本地 `.tools/store-preparation/creative-review-upload/resubmission-receipt.json`。 |
 | 清理演示数据 | PASS | 删除本次创建的演示班组和真机自动化工具，并移除临时开发描述文件。最后读回手机上的 TestFlight 构建仍为 `1795614742`。 |
 
-录像文件为 `RosterWake-0.4.0-iPhone16-review.mp4`，SHA-256 为 `6e0e514414c3d58a0f159be5844879167a277aa79133273360393688e3bcf0d8`。录像、真机测试结果和 Apple 回执保存在本地 `.tools/shots/app-review-physical-20261126/`。Apple 审核团队通过当前版本的私有审核附件查看录像。
+录像文件为 `RosterBell-0.4.0-iPhone16-review.mp4`，SHA-256 为 `6e0e514414c3d58a0f159be5844879167a277aa79133273360393688e3bcf0d8`。录像、真机测试结果和 Apple 回执保存在本地 `.tools/shots/app-review-physical-20261126/`。Apple 审核团队通过当前版本的私有审核附件查看录像。

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="zf_widget_name">RosterWake · Next Alarm</string>
+    <string name="zf_widget_name">RosterBell · Next Alarm</string>
     <string name="zf_widget_caption">Next alarm</string>
     <string name="zf_widget_empty">No upcoming alarms</string>
-    <string name="zf_widget_description">See your next RosterWake alarm. Tap to open the app.</string>
+    <string name="zf_widget_description">See your next RosterBell alarm. Tap to open the app.</string>
     <string name="zf_widget_accessibility">%1$s, %2$s, %3$s, %4$s</string>
 </resources>

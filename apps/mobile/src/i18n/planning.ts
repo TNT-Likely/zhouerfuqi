@@ -227,7 +227,7 @@ const en: typeof zhCN = {
     shortWeekLabel: 'Saturday off',
   },
   home: {
-    appName: 'RosterWake',
+    appName: 'RosterBell',
     profile: 'Profile and settings',
     settings: 'Settings',
     calendar: 'Shift calendar',

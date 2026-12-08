@@ -1,6 +1,6 @@
 <h1 align="center">
   <img src="apps/mobile/assets/icon.png" alt="" width="40" height="40" align="middle" />
-  RosterWake
+  RosterBell
 </h1>
 
 <p align="center"><strong>A shift alarm for work schedules that change.</strong></p>
@@ -14,7 +14,7 @@
 
 <p align="center"><a href="docs/screens/promo.gif">Watch the demo (GIF, v0.3.0, Simplified Chinese)</a></p>
 
-Set a repeating shift rotation or pick dates on a calendar. RosterWake schedules your alarms from that plan and shows you which one is due next. Your schedules stay on your device.
+Set a repeating shift rotation or pick dates on a calendar. RosterBell schedules your alarms from that plan and shows you which one is due next. Your schedules stay on your device.
 
 ## Download
 
@@ -32,7 +32,7 @@ The 0.4.0 release includes English and Simplified Chinese. The screenshots above
 2. Check the next alarm on the home screen or widget. Use the monthly calendar to skip an alarm or change a single day.
 3. Open **Settings → Test alarm** to check the lock-screen behavior on your device.
 
-On iOS 26 and later, RosterWake uses AlarmKit when alarm permission is granted. Earlier versions use local notifications. Android exact alarms and full-screen ringing depend on the device and its permission settings.
+On iOS 26 and later, RosterBell uses AlarmKit when alarm permission is granted. Earlier versions use local notifications. Android exact alarms and full-screen ringing depend on the device and its permission settings.
 
 You can export your schedule as a calendar file, or keep a JSON backup to restore later.
 

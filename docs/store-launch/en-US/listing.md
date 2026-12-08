@@ -1,43 +1,40 @@
-# RosterWake · English (U.S.)
+# RosterBell · English (U.S.)
 
 ## App Store
 
 ### Name
 
-RosterWake: Shift Alarm
+RosterBell: Shift Alarm
 
 ### Subtitle
 
-Rotating shifts & rosters
+Alternate Saturdays & shifts
 
 ### Promotional text
 
-Set your shift cycle once. See your next alarm, change a single day, and test lock-screen ringing before your next shift.
+Keep weekday alarms on their weekly schedule, alternate Saturdays, or set a time for each shift. Change one date when your roster changes.
 
 ### Keywords
 
-rotation,night,work,calendar,nurse,pattern,schedule,2 on 2 off,4 on 4 off,shift worker
+workweek,rotation,roster,calendar,workday,days off,night,2 on 2 off,4 on 4 off
 
 ### Description
 
-RosterWake is a personal alarm clock for work schedules that change. Set a repeating rotation or pick dates on the calendar. Your alarms follow the shifts you set up.
+Work Monday through Friday and every other Saturday? Pick a working Saturday in RosterBell. Your weekday alarms repeat every week and your Saturday alarm repeats every two weeks.
 
-- Start with weekdays, alternating Saturdays, or a rotating schedule such as 2 on, 2 off.
-- Set different alarm times for early and late shifts. Add more than one alarm to the same shift.
-- See what's coming up on the monthly calendar and the Next Alarm widget.
-- Skip one alarm or change the time for a single day. Your regular rotation stays in place.
-- Check alarm permissions and schedule a short lock-screen test in Settings.
-- Export a schedule as a calendar file or keep a JSON backup you can restore later.
+For an early, early, late, late, off, off rotation, give the early and late shifts their own alarm times. You can set several alarms per shift or pick exact workdays on the calendar when you get a new roster each month.
 
-RosterWake uses system alarms on iOS 26 and later when alarm access is allowed. Earlier iOS versions use local notifications. You can see how your next alarm is scheduled in the app.
+When you cover a shift, choose the date on the monthly calendar. Change that day's alarm, add one to a day off, or restore the scheduled time later. The rest of the rotation continues as planned. Fixed workweek schedules can also follow mainland China's public holidays and official makeup workdays.
 
-Your schedules stay on your device. No account is needed.
+Check the first alarm before enabling a schedule. Home shows the next alarm and how it was scheduled. Settings has a 30-second lock-screen alarm test. On iOS 26 or later, RosterBell uses system alarms with your permission. Earlier versions use local notifications.
+
+See the next alarm in the Home Screen widget, export a month as a calendar file, or back up your schedules to a JSON file. Your schedules stay on your device. No account is needed.
 
 ## Google Play
 
 ### App name
 
-RosterWake: Shift Alarm
+RosterBell: Shift Alarm
 
 ### Short description
 
@@ -45,7 +42,7 @@ Set alarms for rotating shifts and see when your next one will ring.
 
 ### Full description
 
-Rotating shifts make it easy to forget which alarm to set. With RosterWake, you set your shift pattern and the alarms for each kind of shift. RosterWake works out which alarm is due next.
+Rotating shifts make it easy to forget which alarm to set. With RosterBell, you set your shift pattern and the alarms for each kind of shift. RosterBell works out which alarm is due next.
 
 • Start with weekdays, alternating Saturdays, or a rotation such as 2 on, 2 off.
 • Give early and late shifts their own alarm times, or pick individual dates on the calendar.

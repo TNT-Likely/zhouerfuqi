@@ -1,4 +1,4 @@
-# RosterWake App Store artwork · 周而复起商店创意素材
+# RosterBell App Store artwork · 周而复起商店创意素材
 
 The iOS 0.4.0 artwork pairs an ivory bell with a six-part blue dial. The six sections come from the app’s two-early, two-late, two-off rotation. In the header, layers of paper lead from midnight blue into sunrise. In search results, a ringing bell on the left sits beside the app’s actual next alarm.
 

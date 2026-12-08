@@ -1,8 +1,8 @@
 {
   "expo": {
-    "name": "RosterWake",
+    "name": "RosterBell",
     "slug": "zhouerfuqi",
-    "version": "0.4.0",
+    "version": "0.4.1",
     "scheme": "zhouerfuqi",
     "icon": "./assets/icon.png",
     "orientation": "portrait",
@@ -20,8 +20,8 @@
       "supportsTablet": false,
       "infoPlist": {
         "CFBundleAllowMixedLocalizations": true,
-        "NSAlarmKitUsageDescription": "RosterWake uses system alarms to ring at the times in your shift schedule.",
-        "NSPhotoLibraryUsageDescription": "Choose a photo to use as your avatar on the RosterWake home screen.",
+        "NSAlarmKitUsageDescription": "RosterBell uses system alarms to ring at the times in your shift schedule.",
+        "NSPhotoLibraryUsageDescription": "Choose a photo to use as your avatar on the RosterBell home screen.",
         "ITSAppUsesNonExemptEncryption": false
       }
     },
@@ -54,7 +54,7 @@
       [
         "expo-image-picker",
         {
-          "photosPermission": "Choose a photo to use as your avatar on the RosterWake home screen.",
+          "photosPermission": "Choose a photo to use as your avatar on the RosterBell home screen.",
           "cameraPermission": false,
           "microphonePermission": false
         }

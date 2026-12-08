@@ -34,7 +34,7 @@ const zh = {
 };
 
 const en: typeof zh = {
-  appName: 'RosterWake',
+  appName: 'RosterBell',
   noneScheduled: 'No upcoming alarms',
   syncing: 'Scheduling alarms',
   syncFailed: 'Could not schedule alarms',
@@ -55,13 +55,13 @@ const en: typeof zh = {
   calendarSharingUnavailable: 'This device cannot share calendar files.',
   calendarAlarmTitle: 'Shift alarm',
   calendarShareTitle: 'Export schedule',
-  unreadableBackup: 'Could not read this JSON file. Choose a complete RosterWake backup.',
-  invalidBackup: 'This file is not a RosterWake backup.',
+  unreadableBackup: 'Could not read this JSON file. Choose a complete RosterBell backup.',
+  invalidBackup: 'This file is not a RosterBell backup.',
   unsupportedBackup: 'This version cannot read the backup format.',
   incompleteBackup: 'The backup contains an incomplete schedule, alarm time, or repeat rule.',
   duplicateBackupGroups: 'The backup contains duplicate schedule IDs.',
   backupShareUnavailable: 'Sharing is unavailable on this device.',
-  backupShareTitle: 'Export RosterWake backup',
+  backupShareTitle: 'Export RosterBell backup',
   recoveryDirectoryUnavailable: 'Could not find the local backup folder.',
   missingUpdateAsset: 'The release is missing update.json.',
   missingUpdateUrl: 'The update is missing an APK URL.',

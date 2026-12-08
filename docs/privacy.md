@@ -38,7 +38,7 @@
 
 Updated November 22, 2026
 
-**RosterWake (周而复起)** is a local-first shift-scheduling alarm app.
+**RosterBell (周而复起)** is a local-first shift-scheduling alarm app.
 
 **We collect no personal data.** No accounts, no analytics, no ads, no trackers. All
 your schedules and settings stay on your device. When you choose an avatar, the

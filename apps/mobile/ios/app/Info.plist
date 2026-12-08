@@ -9,7 +9,7 @@
 	<key>CFBundleDevelopmentRegion</key>
 	<string>$(DEVELOPMENT_LANGUAGE)</string>
 	<key>CFBundleDisplayName</key>
-	<string>RosterWake</string>
+	<string>RosterBell</string>
 	<key>CFBundleExecutable</key>
 	<string>$(EXECUTABLE_NAME)</string>
 	<key>CFBundleIdentifier</key>
@@ -56,9 +56,9 @@
 	<key>LSRequiresIPhoneOS</key>
 	<true/>
 	<key>NSAlarmKitUsageDescription</key>
-	<string>RosterWake uses system alarms to ring at the times in your shift schedule.</string>
+	<string>RosterBell uses system alarms to ring at the times in your shift schedule.</string>
 	<key>NSPhotoLibraryUsageDescription</key>
-	<string>Choose a photo to use as your avatar on the RosterWake home screen.</string>
+	<string>Choose a photo to use as your avatar on the RosterBell home screen.</string>
 	<key>NSAppTransportSecurity</key>
 	<dict>
 		<key>NSAllowsArbitraryLoads</key>

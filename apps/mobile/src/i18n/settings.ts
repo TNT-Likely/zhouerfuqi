@@ -18,7 +18,7 @@ const commonChinese = {
 };
 
 const commonEnglish: typeof commonChinese = {
-  appName: 'RosterWake',
+  appName: 'RosterBell',
   settings: 'Settings',
   done: 'Done',
   cancel: 'Cancel',
@@ -149,7 +149,7 @@ const settingsChinese = {
 };
 
 const settingsEnglish: typeof settingsChinese = {
-  startupFailed: 'Couldn’t start RosterWake',
+  startupFailed: 'Couldn’t start RosterBell',
   alarmsAndReliability: 'Alarms and reliability',
   noUpcomingAlarm: 'Set up a schedule to see your next alarm.',
   permissionsStatus: 'Permissions',
@@ -162,7 +162,7 @@ const settingsEnglish: typeof settingsChinese = {
   resyncAlarms: 'Resync alarms',
   confirmResync: 'Resync alarms?',
   resyncDetail: 'Schedule alarms for the next 14 days',
-  resyncExplanation: 'RosterWake will recalculate the next 14 days of alarms from your current schedule.',
+  resyncExplanation: 'RosterBell will recalculate the next 14 days of alarms from your current schedule.',
   resyncFailed: 'Couldn’t sync alarms',
   resynced: 'Alarm schedule refreshed',
   registeredAlerts: (count) => `Scheduled ${count} ${count === 1 ? 'alert' : 'alerts'}.`,
@@ -181,8 +181,8 @@ const settingsEnglish: typeof settingsChinese = {
   widgets: 'Home screen widget',
   widgetsDetail: 'See your next scheduled alarm',
   addWidget: 'Add the widget',
-  addWidgetAndroid: 'Touch and hold an empty area on the Home screen, open Widgets, and choose RosterWake.',
-  addWidgetIos: 'Touch and hold an empty area on the Home Screen, tap Add Widget, and search for RosterWake.',
+  addWidgetAndroid: 'Touch and hold an empty area on the Home screen, open Widgets, and choose RosterBell.',
+  addWidgetIos: 'Touch and hold an empty area on the Home Screen, tap Add Widget, and search for RosterBell.',
   dataAndBackups: 'Data and backups',
   chinesePublicHolidays: 'Mainland China public holidays',
   holidayCatalog: (years) => `holiday-cn · ${years}`,
@@ -206,7 +206,7 @@ const settingsEnglish: typeof settingsChinese = {
   importBackupFailed: 'Couldn’t import the backup',
   confirmRestore: 'Restore schedules from this backup?',
   confirmRestoreAction: 'Restore',
-  recoveryCopyExplanation: 'RosterWake will save a copy of your current schedules on this device before restoring.',
+  recoveryCopyExplanation: 'RosterBell will save a copy of your current schedules on this device before restoring.',
   emptySchedule: 'No schedules',
   groupNames: (names) => names.join(', '),
   replaceGroups: (count) => `Replaces ${count} current ${count === 1 ? 'schedule' : 'schedules'}`,
@@ -241,7 +241,7 @@ const settingsEnglish: typeof settingsChinese = {
   newVersion: 'New version',
   releaseNotes: 'What’s new',
   systemInstallerInstructions: 'The system installer will open after the download.',
-  aboutApp: 'About RosterWake',
+  aboutApp: 'About RosterBell',
   aboutAppDetail: 'Version, source code, and privacy',
   alarmPermissions: 'Alarm permissions',
   alarmPermission: 'Alarm access',
@@ -254,7 +254,7 @@ const settingsEnglish: typeof settingsChinese = {
   fullScreenAlerts: 'Full-screen alerts',
   openFullScreenSettingsFailed: 'Couldn’t open full-screen alert settings',
   testAfterGrant: 'After granting access, run a test alarm to check how it rings.',
-  grantInSystemSettings: 'Allow RosterWake to ring in system settings.',
+  grantInSystemSettings: 'Allow RosterBell to ring in system settings.',
 };
 
 export const settingsCopy = {

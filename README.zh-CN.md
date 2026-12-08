@@ -1,6 +1,6 @@
 <h1 align="center">
   <img src="apps/mobile/assets/icon.png" alt="" width="40" height="40" align="middle" />
-  周而复起 · RosterWake
+  周而复起 · RosterBell
 </h1>
 
 <p align="center"><strong>设好班表，闹钟按班次响。</strong></p>
