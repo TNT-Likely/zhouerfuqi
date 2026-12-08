@@ -178,6 +178,7 @@ cd apps/mobile/android
 | 送审流程(2026 新版) | 发布审核页保存后 → 弹「要前往发布概览吗」→ 转到概览 → **「提交 N 项更改以供审核」**(蓝按钮)→ 确认 → 「正在审核中的更改」。审核通过上线后 API 才解锁(提交即解锁 ❌,探针验证过) |
 | 本地 Gradle 构建 RN 断网方案 | Maven Central 大文件传输必死:①手动下载 aar(sha1 校验)注入 `~/.gradle/caches/modules-2/files-2.1/<group>/<module>/<ver>/<sha1>/` ②init script(`--init-script`)全仓库挂 **maven.aliyun.com/repository/{central,google}**(google 仓库里才有 aapt2)③本地 maven 仓库喂 react-android(三件套 aar+pom+module)。react-android 0.88.1 = **171MB**(阿里云直连 12 秒) |
 | Chrome 会话持久化 | pkill TERM 后 cookie 大概率丢;登录后立刻 `sqlite3 Default/Network/Cookies ".backup …/Cookies.bak"` 快照到材料库 `~/Documents/googleplay/chrome-session-backup/`(同机钥匙串密钥可解密,恢复=关 Chrome→cp 回→启动);守卫等待期间每 2h 轮询会话快照是否过期 |
+| **App Store 4.3(a) Spam 拒审(2026-12-08 定案)** | 英文名与既有 app 近似(RotaWake vs RosterWake,一字之差同品类)即触发;澄清信只会换来模板回复("make the app stand out"),不会给相似点。**解药=改名+重提**:全仓 RosterWake→RosterBell(bump 0.4.1),en-US 应用名可走 API PATCH appInfoLocalizations(注意 JSON:API 要包 data/type 层)。被拒版本**原地复用**:PATCH versionString 到新版本号,截图/视频/备注全保留;重提不是新建 submission——旧 submission(UNRESOLVED_ISSUES)的 item PATCH `resolved:true` 后直接对原 submission 发 `submitted:true` 即回 WAITING_FOR_REVIEW。构建轮询别用 `filter[version]`(那是构建号),要 include preReleaseVersion 按营销版本匹配;ASC JWT 20 分钟过期,轮询须逐轮刷新。发英文商店名前先用 iTunes Search API `entity=software` 查重 |
 
 ## 7. 待办与下一步
 
